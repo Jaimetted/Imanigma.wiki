@@ -1,5 +1,5 @@
 # **Objective**
-____ is an app that lets you encrypt a message, hide it inside an image and send it to a friend.
+Imanigma is an app that lets you encrypt a message, hide it inside an image and send it to a friend.
 # **Audience**
      Users looking for privacy when sending a message
 
